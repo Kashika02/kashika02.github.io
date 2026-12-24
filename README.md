@@ -7,9 +7,9 @@ App viết tay & giảng dạy cho Windows — chữ xấu → chữ đẹp, v�
 ## Tải bản Beta mới nhất
 
 - **Phiên bản hiện tại: v1.2.0-beta.2** (24/12/2026)
-- ⬇️ [Tải NoteStudy-Setup-1.2.0-beta.2.exe](https://github.com/study-note-indie/studynote.git.io/releases/download/v1.2.0-beta.2/NoteStudy-Setup-1.2.0-beta.2.exe)
-- Tất cả các bản: [Releases](https://github.com/study-note-indie/studynote.git.io/releases)
-- Trang giới thiệu: https://study-note-indie.github.io/studynote.git.io/
+- ⬇️ [Tải NoteStudy-Setup-1.2.0-beta.2.exe](https://github.com/study-note-indie/study-note-indie.github.io/releases/download/v1.2.0-beta.2/NoteStudy-Setup-1.2.0-beta.2.exe)
+- Tất cả các bản: [Releases](https://github.com/study-note-indie/study-note-indie.github.io/releases)
+- Trang giới thiệu: https://study-note-indie.github.io/
 
 > ⚠️ Bản Beta chưa ký số nên Windows có thể hiện **"Windows protected your PC"** (SmartScreen). Đó là cảnh báo nhà phát hành chưa được nhận diện, không phải phát hiện virus. Bấm **More info → Run anyway** để cài. Chỉ cài từ link chính thức ở trên.
 
