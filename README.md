@@ -39,3 +39,7 @@ Từ beta.2, app **tự động kiểm tra cập nhật** qua GitHub Releases: t
 - 💬 Discord (báo lỗi / góp ý): https://discord.gg/vX8MX96PG
 
 Muốn thử Beta thì comment **"BETA"** trên TikTok hoặc vào Discord nhé!
+
+## Bản web
+
+- [Dùng thử bản web một file](https://study-note-indie.github.io/notestudy.html)
